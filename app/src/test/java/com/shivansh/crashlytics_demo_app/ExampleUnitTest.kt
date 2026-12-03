@@ -1,4 +1,4 @@
-package com.example.crashlytics_demo_app
+package com.shivansh.crashlytics_demo_app
 
 import org.junit.Test
 

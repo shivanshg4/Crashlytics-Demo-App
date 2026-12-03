@@ -1,4 +1,4 @@
-package com.example.crashlytics_demo_app
+package com.shivansh.crashlytics_demo_app
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.example.crashlytics_demo_app", appContext.packageName)
+        assertEquals("com.shivansh.crashlytics_demo_app", appContext.packageName)
     }
 }

@@ -1,4 +1,4 @@
-package com.example.crashlytics_demo_app.ui.theme
+package com.shivansh.crashlytics_demo_app.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
