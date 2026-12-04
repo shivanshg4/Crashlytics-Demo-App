@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Left Curly Brace '{' in Emerald Green #2EA66B -->
+    <path
+        android:fillColor="#2EA66B"
+        android:pathData="M39,32 C35,32 33,34 33,37 L33,48 C33,51 31,52.5 29,54 C31,55.5 33,57 33,60 L33,71 C33,74 35,76 39,76 L39,72 C37,72 37,71 37,69 L37,59 C37,56.5 35.5,55 33.5,54 C35.5,53 37,51.5 37,49 L37,39 C37,37 37,36 39,36 Z" />
+
+    <!-- Amber Play Triangle '▶' in Amber #F0A030 -->
+    <path
+        android:fillColor="#F0A030"
+        android:pathData="M48,43 L64,54 L48,65 Z" />
+
+    <!-- Right Curly Brace '}' in Emerald Green #2EA66B -->
+    <path
+        android:fillColor="#2EA66B"
+        android:pathData="M69,32 C73,32 75,34 75,37 L75,48 C75,51 77,52.5 79,54 C77,55.5 75,57 75,60 L75,71 C75,74 73,76 69,76 L69,72 C71,72 71,71 71,69 L71,59 C71,56.5 72.5,55 74.5,54 C72.5,53 71,51.5 71,49 L71,39 C71,37 71,36 69,36 Z" />
+</vector>
